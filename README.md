@@ -8,7 +8,7 @@ Buy a license and get support in our Discord: **[discord.gg/GeWMjtb3r](https://d
 
 ## Download
 
-Latest releases: **[GitHub Releases](https://github.com/weyno/entire/releases/latest)**
+Latest releases: **[GitHub Releases](https://github.com/dommilife80-crypto/Entire-gota-Client/releases/latest)**
 
 Official sources only:
 
@@ -49,7 +49,7 @@ Do not download Entire from third-party mirrors, reposts or other servers. If so
 
 ## Installation
 
-1. Open **[GitHub Releases](https://github.com/weyno/entire/releases/latest)** and download the latest `Entire Setup x.x.x.exe`.
+1. Open **[GitHub Releases](https://github.com/dommilife80-crypto/Entire-gota-Client/releases/latest)** and download the latest `Entire Setup x.x.x.exe`.
 2. Run the installer.
 3. If Windows SmartScreen appears, click **More info** → **Run anyway**.
 4. Launch **Entire**.
@@ -179,5 +179,5 @@ Entire is a third-party client and is not affiliated with, endorsed by or associ
 ## Links
 
 - **Discord:** https://discord.gg/GeWMjtb3r
-- **Releases:** https://github.com/weyno/entire/releases
+- **Releases:** https://github.com/dommilife80-crypto/Entire-gota-Client/releases
 - **Owner:** @weyyn
